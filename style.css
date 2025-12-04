@@ -1,0 +1,363 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial;
+    font-weight: 600;
+    color: #003366;
+
+    /* ==== FONDO ==== */
+    background-image: url("imagenes/fondo.png"); /* Cambia a .png si tu imagen es .png */
+    background-size: cover;       /* Hace que la imagen cubra toda la pantalla */
+    background-position: center;  /* La centra */
+    background-attachment: fixed; /* Fondo fijo al hacer scroll */
+    background-repeat: no-repeat; /* No repetir la imagen */
+}
+
+h1, h2 {
+    color: #00264d; /* Azul más oscuro */
+}
+
+a {
+    color: #003366; /* Color de enlaces */
+}
+
+/* ===== MENÚ SUPERIOR ===== */
+nav {
+    background-color: #00264d; /* Azul BUAP oscuro */
+    padding: 15px 0; /* Espaciado vertical */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2); /* Sombra elegante */
+    position: sticky; /* Menú fijo al subir */
+    top: 0; /* Lo fija arriba */
+    z-index: 10; /* Lo mantiene encima */
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none; /* Quita puntos */
+    display: flex; /* Menú horizontal */
+    justify-content: center; /* Centrado */
+}
+
+nav ul li {
+    margin: 0 25px; /* Espacio entre botones */
+}
+
+nav ul li a {
+    color: white; /* Texto blanco */
+    text-decoration: none; /* Sin subrayado */
+    font-size: 18px; /* Tamaño */
+    padding: 8px 15px; /* Botón interno */
+    border-radius: 8px; /* Curvas */
+    transition: 0.3s; /* Animación suave */
+}
+
+nav ul li a:hover {
+    background-color: #004c99; /* Cambio de color */
+}
+
+/* ===== SECCIONES ===== */
+section {
+    display: none; /* Ocultas inicialmente */
+    padding: 40px 60px; /* Márgenes internos */
+}
+
+.activa {
+    display: block;
+}
+
+/* ===== TARJETAS ===== */
+.card {
+    background: white; /* Fondo blanco */
+    padding: 20px; /* Espaciado */
+    border-radius: 12px; /* Esquinas redondeadas */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Sombra moderna */
+    margin: 20px auto; /* Centrado */
+    max-width: 900px; /* Ancho máximo */
+}
+
+/* ===== ICONOS SVG ===== */
+.icon {
+    width: 45px; /* Tamaño del ícono */
+    display: block; /* Se trata como bloque */
+    margin: 10px auto; /* Centrado */
+}
+
+/* ===== CAJAS DE SUBIDA ===== */
+.upload-box {
+    border: 2px dashed #003366; /* Línea punteada */
+    padding: 20px; /* Espaciado interno */
+    border-radius: 12px; /* Curvas */
+    text-align: center; /* Centrado */
+    margin-top: 20px; /* Espacio arriba */
+}
+
+input[type="text"] {
+    padding: 10px; /* Espaciado */
+    width: 60%; /* Tamaño */
+    border: 1px solid #003366; /* Borde azul */
+    border-radius: 8px; /* Bordes redondeados */
+}
+
+button {
+    padding: 10px 20px; /* Tamaño del botón */
+    background-color: #004c99; /* Color BUAP */
+    color: white; /* Texto blanco */
+    border: none; /* Sin borde */
+    border-radius: 8px; /* Curvas */
+    margin-left: 10px; /* Espacio lateral */
+}
+
+button:hover {
+    background-color: #003366; /* Oscurecer al pasar */
+}
+
+/* ===== LISTAS DE ENLACES ===== */
+.link-list p {
+    background: #e6eef7; /* Fondo suave */
+    padding: 10px; /* Espaciado */
+    border-radius: 8px; /* Bordes */
+    margin-top: 10px; /* Separación */
+}
+
+/* ===== CARRUSEL DE IMAGENES ===== */
+.carrusel {
+    position: relative;
+    width: 1000px;                 /* MISMO ANCHO QUE text-box */
+    max-width: 90%;              /* Para que sea responsive */
+    height: 600px;               /* Alto más equilibrado */
+    margin: 25px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+}
+
+.carrusel-imagenes {
+    display: flex;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carrusel-imagenes img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          /* Asegura que la imagen se recorte sin deformarse */
+    flex-shrink: 0;
+}
+
+.carrusel-imagenes img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Botones del carrusel */
+.btn-carrusel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#prev {
+    left: 10px;
+}
+
+#next {
+    right: 10px;
+}
+
+.btn-carrusel:hover {
+    background: rgba(0,0,0,0.7);
+}
+
+.video-item {
+    margin-bottom: 35px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #f3f3f3;
+}
+
+.video-item h3 {
+    margin-bottom: 5px;
+}
+
+.video-item p {
+    margin-bottom: 10px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2em;
+    margin-bottom: 25px;
+    color: #1a73e8;
+    font-weight: 700;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+    gap: 25px;
+    padding: 10px;
+}
+
+.video-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.video-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #0d47a1;
+}
+
+.video-description {
+    font-size: 0.95em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.video-player {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 5px;
+    outline: none;
+}
+
+
+
+/* ===== documentos ===== */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  padding: 20px;
+}
+
+.info-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.info-card h3 {
+  font-size: 1.15em;
+  color: #00264d;
+  margin-bottom: 8px;
+}
+
+.info-card p {
+  font-size: 0.95em;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.info-card a {
+  color: #1a73e8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.info-card a:hover {
+  text-decoration: underline;
+}
+
+
+/* Tarjetas para ENLACES */
+.info-card.enlace {
+  background: #e8f1ff;               /* Azul claro */
+  border-left: 6px solid #1a73e8;    /* Borde azul */
+}
+
+/* Tarjetas para PDFs */
+.info-card.pdf {
+  background: #ffe8e8;               /* Rojo claro */
+  border-left: 6px solid #d93025;    /* Borde rojo */
+}
+
+/* Íconos en títulos */
+.info-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Estilo al pasar el mouse */
+.info-card.enlace:hover {
+  box-shadow: 0px 6px 18px rgba(26, 115, 232, 0.25);
+}
+
+.info-card.pdf:hover {
+  box-shadow: 0px 6px 18px rgba(217, 48, 37, 0.25);
+}
+
+
+/* CONTENEDOR GENERAL DE LA ENCUESTA */
+.encuesta-box {
+    background: #f7f7f7;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* TÍTULO DE LA ENCUESTA */
+.encuesta-box h3 {
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #003366;
+    font-weight: bold;
+}
+
+/* IFRAME DE LA ENCUESTA */
+.encuesta-iframe {
+    width: 100%;
+    height: 800px;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .encuesta-iframe {
+        height: 600px;
+    }
+}
+
+.text-box {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);           /* Desenfoque del fondo */
+    -webkit-backdrop-filter: blur(10px);   /* Compatibilidad */
+    border-radius: 15px;                   /* Bordes redondeados */
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    margin: 20px auto;
+    max-width: 900px;                      /* Ajuste para que no ocupe toda la pantalla */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
